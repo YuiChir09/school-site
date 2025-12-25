@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Четвертные оценки</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f6f8;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #f47c3c, #f39c6b);
+    color: rgb(255, 255, 255);
+    padding: 16px;
+    display: flex;
+    align-items: center;
+}
+
+.back {
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.title {
+    flex: 1;
+    text-align: center;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* CARDS */
+.container {
+    padding: 16px;
+}
+
+.subject {
+    background: rgb(255, 239, 227);
+    border-radius: 18px;
+    padding: 16px;
+    margin-bottom: 16px;
+}
+
+.subject h3 {
+    margin-bottom: 8px;
+}
+
+/* QUARTER LABELS */
+.quarter-labels {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 6px;
+    font-size: 12px;
+    color: #666;
+}
+
+.quarter-labels div {
+    width: 60px;
+    text-align: center;
+}
+
+/* QUARTERS */
+.quarters {
+    display: flex;
+    gap: 10px;
+}
+
+.q {
+    width: 60px;
+    height: 60px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    font-weight: bold;
+    background: #eaeaea;
+    color: #888;
+}
+
+/* COLORS FOR MARKS */
+.q.five {
+    background: #4CAF50;
+    color: white;
+}
+
+.q.four {
+    background: #4a90e2;
+    color: white;
+}
+
+.q.three {
+    background: #f5a623;
+    color: white;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="back" onclick="history.back()">←</div>
+    <div class="title">Четвертные оценки</div>
+</header>
+
+<div class="container">
+
+    <!-- Русский язык -->
+    <div class="subject">
+        <h3>Русский язык</h3>
+
+        <div class="quarter-labels">
+            <div>1 четверть</div>
+            <div>2 четверть</div>
+            <div>3 четверть</div>
+            <div>4 четверть</div>
+        </div>
+
+        <div class="quarters">
+            <div class="q four">4</div>
+            <div class="q four">4</div>
+            <div class="q">–</div>
+            <div class="q">–</div>
+        </div>
+    </div>
+
+    <!-- Физика -->
+    <div class="subject">
+        <h3>Физика</h3>
+
+        <div class="quarter-labels">
+            <div>1 четверть</div>
+            <div>2 четверть</div>
+            <div>3 четверть</div>
+            <div>4 четверть</div>
+        </div>
+
+        <div class="quarters">
+            <div class="q four">4</div>
+            <div class="q four">4</div>
+            <div class="q">–</div>
+            <div class="q">–</div>
+        </div>
+    </div>
+
+    <!-- Русская Литература -->
+    <div class="subject">
+        <h3>Русская литература</h3>
+
+        <div class="quarter-labels">
+            <div>1 четверть</div>
+            <div>2 четверть</div>
+            <div>3 четверть</div>
+            <div>4 четверть</div>
+        </div>
+
+        <div class="quarters">
+            <div class="q four">4</div>
+            <div class="q four">4</div>
+            <div class="q">–</div>
+            <div class="q">–</div>
+        </div>
+    </div>
+
+    <!-- Физическая культура -->
+    <div class="subject">
+        <h3>Физическая культура</h3>
+
+        <div class="quarter-labels">
+            <div>1 четверть</div>
+            <div>2 четверть</div>
+            <div>3 четверть</div>
+            <div>4 четверть</div>
+        </div>
+
+        <div class="quarters">
+            <div class="q four">4</div>
+            <div class="q four">4</div>
+            <div class="q">–</div>
+            <div class="q">–</div>
+        </div>
+    </div>
+
+    <!-- География -->
+    <div class="subject">
+        <h3>География</h3>
+
+        <div class="quarter-labels">
+            <div>1 четверть</div>
+            <div>2 четверть</div>
+            <div>3 четверть</div>
+            <div>4 четверть</div>
+        </div>
+
+        <div class="quarters">
+            <div class="q five">5</div>
+            <div class="q">–</div>
+            <div class="q">–</div>
+            <div class="q">–</div>
+        </div>
+    </div>
+
+    <!-- Допризывная подготовка -->
+    <div class="subject">
+        <h3>Допризывная подготовка</h3>
+
+        <div class="quarter-labels">
+            <div>1 четверть</div>
+            <div>2 четверть</div>
+            <div>3 четверть</div>
+            <div>4 четверть</div>
+        </div>
+
+        <div class="quarters">
+            <div class="q five">5</div>
+            <div class="q">–</div>
+            <div class="q">–</div>
+            <div class="q">–</div>
+        </div>
+    </div>
+
+    <!-- Кыргызская литература -->
+    <div class="subject">
+        <h3>Кыргызская литература</h3>
+
+        <div class="quarter-labels">
+            <div>1 четверть</div>
+            <div>2 четверть</div>
+            <div>3 четверть</div>
+            <div>4 четверть</div>
+        </div>
+
+        <div class="quarters">
+            <div class="q four">4</div>
+            <div class="q">–</div>
+            <div class="q">–</div>
+            <div class="q">–</div>
+        </div>
+    </div>
+
+    <!-- Человек и Общество -->
+    <div class="subject">
+        <h3>Человек и Общество</h3>
+
+        <div class="quarter-labels">
+            <div>1 четверть</div>
+            <div>2 четверть</div>
+            <div>3 четверть</div>
+            <div>4 четверть</div>
+        </div>
+
+        <div class="quarters">
+            <div class="q five">5</div>
+            <div class="q">–</div>
+            <div class="q">–</div>
+            <div class="q">–</div>
+        </div>
+    </div>
+
+    <!-- Английский язык -->
+    <div class="subject">
+        <h3>Английский язык</h3>
+
+        <div class="quarter-labels">
+            <div>1 четверть</div>
+            <div>2 четверть</div>
+            <div>3 четверть</div>
+            <div>4 четверть</div>
+        </div>
+
+        <div class="quarters">
+            <div class="q four">4</div>
+            <div class="q four">4</div>
+            <div class="q">–</div>
+            <div class="q">–</div>
+        </div>
+    </div>
+
+    <!-- Кыргызский язык -->
+    <div class="subject">
+        <h3>Кыргызский язык</h3>
+
+        <div class="quarter-labels">
+            <div>1 четверть</div>
+            <div>2 четверть</div>
+            <div>3 четверть</div>
+            <div>4 четверть</div>
+        </div>
+
+        <div class="quarters">
+            <div class="q four">4</div>
+            <div class="q four">4</div>
+            <div class="q">–</div>
+            <div class="q">–</div>
+        </div>
+    </div>
+
+    <!-- Химия -->
+    <div class="subject">
+        <h3>Химия</h3>
+
+        <div class="quarter-labels">
+            <div>1 четверть</div>
+            <div>2 четверть</div>
+            <div>3 четверть</div>
+            <div>4 четверть</div>
+        </div>
+
+        <div class="quarters">
+            <div class="q">-</div>
+            <div class="q five">5</div>
+            <div class="q">–</div>
+            <div class="q">–</div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>

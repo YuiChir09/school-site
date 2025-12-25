@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Оценки</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f6f8;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #f47c3c, #f39c6b);
+    color: white;
+    padding: 16px;
+    display: flex;
+    align-items: center;
+}
+
+.back {
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.title {
+    flex: 1;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* CARD */
+.card {
+    background: #fee3d2;
+    margin: 16px;
+    padding: 16px;
+    border-radius: 18px;
+    border: 2px solid #faab79; /* Толщина, стиль, цвет */
+}
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.avg {
+    background: #4aa3ff;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.teacher {
+    font-size: 14px;
+    color: #666;
+    margin: 6px 0 10px;
+}
+
+.marks {
+    display: flex;
+    gap: 8px;
+}
+
+.mark {
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.m5 { background: #4caf50; }
+.m4 { background: #4aa3ff; }
+.m3 { background: #ff9800; }
+.m2 { background: #f44336; }
+</style>
+</head>
+<body>
+
+<header>
+    <div class="back" onclick="history.back()">←</div>
+    <div class="title">ОЦЕНКИ</div>
+</header>
+
+<div class="card">
+    <div class="top">
+        <h3>Биология</h3>
+        <div class="avg">4.00</div>
+    </div>
+    <div class="teacher">Бекмухаметова Зулпиям</div>
+    <div class="marks">
+        <div class="mark m4">4</div>
+        <div class="mark m3">3</div>
+        <div class="mark m5">5</div>
+        <div class="mark m4">4</div>
+    </div>
+</div>
+
+<div class="card">
+    <div class="top">
+        <h3>Физика</h3>
+        <div class="avg">4.00</div>
+    </div>
+    <div class="teacher">Наиманова Джидакуль</div>
+    <div class="marks">
+        <div class="mark m4">4</div>
+        <div class="mark m3">3</div>
+        <div class="mark m5">5</div>
+        <div class="mark m3">3</div>
+        <div class="mark m4">4</div>
+    </div>
+</div>
+
+<div class="card">
+    <div class="top">
+        <h3>Английский язык</h3>
+        <div class="avg">4.00</div>
+    </div>
+    <div class="teacher">Аксенова Светлана</div>
+    <div class="marks">
+        <div class="mark m5">5</div>
+        <div class="mark m4">4</div>
+        <div class="mark m5">5</div>
+        <div class="mark m4">4</div>
+        <div class="mark m3">3</div>
+        <div class="mark m3">3</div>
+    </div>
+</div>
+
+<div class="card">
+    <div class="top">
+        <h3>Русская литература</h3>
+        <div class="avg">4.00</div>
+    </div>
+    <div class="teacher">Лысенкова Любовь</div>
+    <div class="marks">
+        <div class="mark m4">4</div>
+        <div class="mark m4">4</div>
+        <div class="mark m4">4</div>
+        <div class="mark m4">4</div>
+        <div class="mark m4">4</div>
+    </div>
+</div>
+
+<div class="card">
+    <div class="top">
+        <h3>Человек и Общество</h3>
+        <div class="avg">4.25</div>
+    </div>
+    <div class="teacher">Молдокулова Светлана</div>
+    <div class="marks">
+        <div class="mark m5">5</div>
+        <div class="mark m4">4</div>
+        <div class="mark m4">4</div>
+        <div class="mark m4">4</div>
+    </div>
+</div>
+
+<div class="card">
+    <div class="top">
+        <h3>История</h3>
+        <div class="avg">4.33</div>
+    </div>
+    <div class="teacher">Красная Ксения</div>
+    <div class="marks">
+        <div class="mark m5">5</div>
+        <div class="mark m4">4</div>
+        <div class="mark m4">4</div>
+    </div>
+</div>
+
+<div class="card">
+    <div class="top">
+        <h3>География</h3>
+        <div class="avg">4.00</div>
+    </div>
+    <div class="teacher">Тынаева Бюбю</div>
+    <div class="marks">
+        <div class="mark m5">5</div>
+        <div class="mark m4">4</div>
+        <div class="mark m5">5</div>
+        <div class="mark m5">5</div>
+        <div class="mark m5">5</div>
+    </div>
+</div>
+
+<div class="card">
+    <div class="top">
+        <h3>Русский язык</h3>
+        <div class="avg">4.33</div>
+    </div>
+    <div class="teacher">Лысенкова Любовь</div>
+    <div class="marks">
+        <div class="mark m5">5</div>
+        <div class="mark m4">4</div>
+        <div class="mark m4">4</div>
+    </div>
+</div>
+
+<div class="card">
+    <div class="top">
+        <h3>Физическая культура</h3>
+        <div class="avg">4.00</div>
+    </div>
+    <div class="teacher">Гайдученко Оксана</div>
+    <div class="marks">
+        <div class="mark m5">5</div>
+        <div class="mark m4">4</div>
+        <div class="mark m5">5</div>
+        <div class="mark m3">3</div>
+        <div class="mark m3">3</div>
+    </div>
+</div>
+
+<div class="card">
+    <div class="top">
+        <h3>Кыргызский язык</h3>
+        <div class="avg">4.25</div>
+    </div>
+    <div class="teacher">Алымсеитова Каниса</div>
+    <div class="marks">
+        <div class="mark m5">5</div>
+        <div class="mark m4">4</div>
+        <div class="mark m4">4</div>
+        <div class="mark m4">4</div>
+    </div>
+</div>
+
+<div class="card">
+    <div class="top">
+        <h3>Геометрия</h3>
+        <div class="avg">4.00</div>
+    </div>
+    <div class="teacher">Королькова Кристина</div>
+    <div class="marks">
+        <div class="mark m5">5</div>
+        <div class="mark m3">3</div>
+        <div class="mark m4">4</div>
+        <div class="mark m4">4</div>
+    </div>
+</div>
+
+<div class="card">
+    <div class="top">
+        <h3>Алгебра</h3>
+        <div class="avg">4.00</div>
+    </div>
+    <div class="teacher">Королькова Кристина</div>
+    <div class="marks">
+        <div class="mark m4">4</div>
+        <div class="mark m4">4</div>
+        <div class="mark m4">4</div>
+    </div>
+</div>
+
+<div class="card">
+    <div class="top">
+        <h3>Химия</h3>
+        <div class="avg">4.67</div>
+    </div>
+    <div class="teacher">Торогелди кызы Алтынай</div>
+    <div class="marks">
+        <div class="mark m5">5</div>
+        <div class="mark m4">4</div>
+        <div class="mark m5">5</div>
+    </div>
+</div>
+
+<div class="card">
+    <div class="top">
+        <h3>Кыргызская литература</h3>
+        <div class="avg">4.00</div>
+    </div>
+    <div class="teacher">???</div>
+    <div class="marks">
+        <div class="mark m5">5</div>
+        <div class="mark m4">4</div>
+        <div class="mark m3">3</div>
+    </div>
+</div>
+
+</body>
+</html>

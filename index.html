@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Дневник</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f6f8;
+    overflow-x: hidden;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #f47c3c, #f39c6b);
+    color: white;
+    padding: 16px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.burger {
+    font-size: 26px;
+    cursor: pointer;
+}
+
+.title {
+    flex: 1;
+    text-align: center;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/* SIDE MENU */
+.side-menu {
+    position: fixed;
+    top: 0;
+    left: -100%;
+    width: 80%;
+    max-width: 320px;
+    height: 100%;
+    background: #f7f3f3;
+    transition: 0.3s;
+    z-index: 100;
+}
+
+.side-menu.active {
+    left: 0;
+}
+
+.profile {
+    background: linear-gradient(135deg, #f47c3c, #f39c6b);
+    color: white;
+    padding: 20px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+.menu {
+    padding: 16px;
+}
+
+.menu button {
+    width: 100%;
+    background: white;
+    border: none;
+    padding: 14px;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    font-size: 16px;
+    text-align: left;
+    cursor: pointer;
+}
+
+/* OVERLAY */
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.3);
+    display: none;
+    z-index: 50;
+}
+
+.overlay.active {
+    display: block;
+}
+
+/* CONTENT */
+.container {
+    padding: 16px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 16px;
+}
+
+.card {
+    background: white;
+    border-radius: 18px;
+    padding: 20px;
+    text-align: center;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.icon {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-weight: bold;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="burger" onclick="openMenu()">☰</div>
+    <div class="title">ДНЕВНИК</div>
+</header>
+
+<!-- SIDE MENU -->
+<div class="side-menu" id="menu">
+    <div class="profile">
+        <h3>Жумакадыров Али</h3>
+        <p>Школа №20<br>г. Бишкек</p>
+    </div>
+
+    <div class="menu">
+        <button onclick="goToQuarter()">📊 Четвертные оценки</button>
+        <button>⚙️ Настройки</button>
+        <button>🚪 Выход</button>
+    </div>
+</div>
+
+<div class="overlay" id="overlay" onclick="closeMenu()"></div>
+
+<!-- MAIN -->
+<div class="container">
+
+    <div class="card" onclick="goToShedule()">
+        <div class="icon">📋</div>
+        <p>РАСПИСАНИЕ</p>
+    </div>
+
+    <!-- ОЦЕНКИ -->
+    <div class="card" onclick="goToGrades()">
+        <div class="icon">📝</div>
+        <p>ОЦЕНКИ</p>
+    </div>
+
+    <div class="card" onclick="goToAttendance()">
+        <div class="icon">📅</div>
+        <p>ПОСЕЩАЕМОСТЬ</p>
+    </div>
+
+    <div class="card" onclick="goToMessegs()">
+        <div class="icon">🔔</div>
+        <p>СООБЩЕНИЯ</p>
+    </div>
+
+</div>
+
+<script>
+const menu = document.getElementById("menu");
+const overlay = document.getElementById("overlay");
+
+function openMenu() {
+    menu.classList.add("active");
+    overlay.classList.add("active");
+}
+
+function closeMenu() {
+    menu.classList.remove("active");
+    overlay.classList.remove("active");
+}
+
+function goToQuarter() {
+    window.location.href = "quarter.html";
+}
+
+function goToGrades() {
+    window.location.href = "grades.html";
+}
+
+function goToShedule() {
+    window.location.href = "shedule.html";
+}
+
+function goToMessegs() {
+    window.location.href = "messegs.html";
+}
+
+function goToAttendance() {
+    window.location.href = "attendance.html";
+}
+</script>
+
+</body>
+</html>
